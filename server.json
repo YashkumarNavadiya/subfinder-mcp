@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.YashkumarNavadiya/subfinder-mcp",
+  "title": "subfinder-mcp",
+  "description": "Zero-dependency MCP server for ProjectDiscovery Subfinder subdomain discovery.",
+  "repository": {
+    "url": "https://github.com/YashkumarNavadiya/subfinder-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "subfinder-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "SUBFINDER_MCP_ALLOWED_ROOTS",
+          "description": "Optional path-separated allowed root directories",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "SUBFINDER_MCP_BIN",
+          "description": "Optional path override for subfinder binary",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
